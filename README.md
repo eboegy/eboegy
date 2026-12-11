@@ -11,6 +11,7 @@ point is that people use it.
 
 | Repository | What it does |
 | --- | --- |
+| [egyptian-law-mcp](https://github.com/eboegy/egyptian-law-mcp) | Egyptian legislation, article by article, for AI assistants and code. Six instruments to start: the Constitution, the Civil Code, the Commercial Code, Companies, Intellectual Property and Cybercrime. |
 | [tafqeet](https://github.com/eboegy/tafqeet) | Arabic number-to-words for contracts and invoices. `amount_in_words("1234.56")` gives فقط ألف ومائتان وأربعة وثلاثون جنيهًا وستة وخمسون قرشًا لا غير |
 
 ### How I work
